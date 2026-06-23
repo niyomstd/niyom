@@ -1,27 +1,36 @@
-# phpstorm project files
-.idea
+```gitignore
+# Dependencies
+vendor/
 
-# netbeans project files
-nbproject
+# Logs
+logs/
+*.log
 
-# zend studio for eclipse project files
-.buildpath
-.project
-.settings
+# Environment
+.env
+.env.local
+*.env.*
 
-# windows thumbnail cache
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
 Thumbs.db
 
-# composer vendor dir
-/vendor
-
-# composer itself is not needed
-composer.phar
-
-# Mac DS_Store Files
-.DS_Store
-
-# phpunit itself is not needed
-phpunit.phar
-# local phpunit config
-/phpunit.xml
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+dist/
+build/
+target/
+```
